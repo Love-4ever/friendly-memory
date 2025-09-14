@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="demo"></h1>
+    <h2 id="day"></h2>
+    <button onclick="myfunc()">Click the see the time</button>
+
+    <script>
+        function myfunc() {
+            var greetings
+            var time = new Date().getHours()
+
+            if (time < 6) {
+                greetings = "Good Morning to all"
+                document.body.style.background = "yellow"
+            }
+            if (time < 12) {
+                greetings = "Good Afternoon if you are here"
+                document.body.style.background = "pink"
+            }
+            if (time < 16) {
+                greetings = "Good Evening get ready for bed"
+                document.body.style.background = "purple"
+            }
+            else {
+                greetings = "Good Night, go to sleep"
+                document.body.style.background = "blue"
+            }
+            document.getElementById("demo").innerHTML = "The Current time is " + time
+            document.getElementById("day").innerHTML = greetings
+
+        }
+    </script>
+</body>
+
+</html>
